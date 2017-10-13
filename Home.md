@@ -1,4 +1,4 @@
-# rubyでmcmdを利用するライブラリ
+# rubyでmcmdを利用するライブラリ(開発中)
 
 ## install
 
